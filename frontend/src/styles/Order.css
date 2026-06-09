@@ -1,0 +1,107 @@
+.orders-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.orders-container h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Grid layout */
+.order-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+/* Card styling */
+.order-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 16px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.2s ease;
+}
+
+.order-card:hover {
+    transform: translateY(-4px);
+}
+
+.order-card h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+    word-break: break-all;
+}
+
+.order-card p {
+    margin: 6px 0;
+    font-size: 14px;
+}
+
+/* Status styles */
+.order-status {
+    font-weight: 600;
+}
+
+.order-status.delivered {
+    color: green;
+}
+
+.order-status.pending {
+    color: orange;
+}
+
+.order-status.cancelled {
+    color: red;
+}
+
+/* Products section */
+.ordered-products {
+    margin-top: 10px;
+}
+
+.ordered-products h4 {
+    margin-bottom: 6px;
+    font-size: 15px;
+}
+
+.ordered-product {
+    padding: 6px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.ordered-product:last-child {
+    border-bottom: none;
+}
+
+/* Mobile tweaks */
+@media (max-width: 768px) {
+    .orders-container {
+        padding: 15px;
+    }
+
+    .order-card {
+        padding: 14px;
+    }
+
+    .order-card h3 {
+        font-size: 14px;
+    }
+
+    .order-card p {
+        font-size: 13px;
+    }
+}
+
+/* Extra small screens */
+@media (max-width: 480px) {
+    .order-list {
+        grid-template-columns: 1fr;
+    }
+
+    .orders-container h1 {
+        font-size: 20px;
+    }
+}
